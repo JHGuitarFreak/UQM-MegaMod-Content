@@ -1259,7 +1259,7 @@ Current Star System
 
 
 #(X/Y Range)
-X/Y Range
+%s Range
 
 
 #(Star Table)
