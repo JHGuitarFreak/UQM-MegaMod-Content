@@ -11,5 +11,6 @@ addons/3do-mode-hd/.*
 addons/dos-mode-sd/.*
 !addons/dos-mode-hd/
 addons/dos-mode-hd/.*
+customs/
 *.uqm
 .vs
