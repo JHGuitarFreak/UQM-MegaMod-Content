@@ -425,6 +425,13 @@ Tinted Sphere Scan
 Lander View Style
 
 
+#(DOS,3DO,Expanded,Full Screen) -- GEN_ENG_STR_BASE + 36
+DOS
+3DO
+Expanded
+Full Screen
+
+
 #(None,MixSDL,OpenAL) -- GEN_AUD_STR_BASE
 None
 MixSDL
